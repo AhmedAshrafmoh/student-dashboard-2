@@ -1,0 +1,6 @@
+/* most layout now comes from Bootstrap classes in the components,
+   this file just holds a couple of extra tweaks */
+
+.footer {
+  font-size: 14px;
+}
